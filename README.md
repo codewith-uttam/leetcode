@@ -10,6 +10,7 @@ This repository contains my solutions to various LeetCode coding challenges. The
 - Valid Parentheses (Problem #20)
 - Add Two Numbers (Problem #2)
 - Minimum Number of Pushes to Type Word II (Problem #3016)
+- Palindrome Number (Problem #9)
 
 ## Project Architecture
 The repository is structured to hold individual solutions. Each problem is implemented in its own file and can be executed independently.
@@ -20,7 +21,8 @@ leetcode/
 │   ├── README.md               # Project documentation
 │   ├── Valid-Parentheses.js    # Solution for "Valid Parentheses"
 │   ├── add2number.js           # Solution for "Add Two Numbers"
-│   └── Minimum-Number-of-Pushes-to-Type-Word-II.js # Solution for "Minimum Number of Pushes to Type Word II"
+│   ├── Minimum-Number-of-Pushes-to-Type-Word-II.js # Solution for "Minimum Number of Pushes to Type Word II"
+│   └── PalindromeNumber.js     # Solution for "Palindrome Number"
 └── ...                         # Future problems and categories
 ```
 
